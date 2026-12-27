@@ -38,4 +38,4 @@ using Gemini 2.5 Pro and GPT-5.6-Sol with the exact dataset-specific prompts
 provided in this repository. The default settings of the corresponding
 interfaces were used. Unavailable metadata are stated explicitly.
 
-No dataset images, API keys, model checkpoints, or private data are included.
+
