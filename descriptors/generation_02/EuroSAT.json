@@ -1,4 +1,5 @@
 {
+  
   "annualcrop": ["bright seasonal crop parcels", "freshly planted field rows", "harvested annual farmland", "rectangular cereal plots", "mixed-color crop mosaic", "bare and green rotations", "dense row-crop texture", "large cultivated blocks", "regular plowed fields", "short-cycle agricultural patches"],
   "forest": ["continuous closed tree canopy", "dark evergreen woodland", "mixed broadleaf crowns", "dense irregular treetops", "shadowed forest cover", "large unbroken wooded tract", "rough green canopy texture", "mature conifer stands", "natural forest edge", "thick clustered trees"],
   "herbaceousvegetation": ["low wild plant cover", "patchy natural grassland", "mixed herb and scrub texture", "unmanaged green vegetation", "pale seasonal ground cover", "irregular meadow surface", "dense nonwoody vegetation", "open weedy terrain", "mottled herbaceous field", "natural low-growth landscape"],
