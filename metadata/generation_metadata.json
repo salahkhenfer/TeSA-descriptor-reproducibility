@@ -1,4 +1,5 @@
 {
+  
   "schema_version": 1,
   "descriptor_count_per_class": 10,
   "datasets": ["UCM", "NWPU", "AID", "rsscn7", "EuroSAT"],
